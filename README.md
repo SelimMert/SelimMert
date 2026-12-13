@@ -2,7 +2,7 @@
 Merhabalar ben Selim Mert Durlanık.
 
 
-Uludağ üniversitesi Bilgisayar mühendisliği 1. sınıf öğrencisiyim.
+--Uludağ üniversitesi Bilgisayar mühendisliği 1. sınıf öğrencisiyim.
 
 
 - Aktif olarak algoritma, C programlama, gömülü sistemler üzerine kendimi geliştiriyorum.
