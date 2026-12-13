@@ -1,4 +1,4 @@
-<img width="1728" height="576" alt="b244acb6-59a3-46f7-bbb7-fd14199ae8ef" src="https://github.com/user-attachments/assets/965654a4-8bcd-4cd9-9af4-7fff6bb357f5" />
+<img width="1729" height="576" alt="e5b0300c-d715-43a3-9388-b10ea1103540" src="https://github.com/user-attachments/assets/0d35fad3-9fc9-4093-9ec9-822ec9ea4da5" />
 Merhabalar ben Selim Mert.
 
 Uludağ üniversitesi Bilgisayar mühendiliği 1. sınıf öğrencisiyim
