@@ -6,5 +6,4 @@ Uludağ üniversitesi Bilgisayar mühendisliği 1. sınıf öğrencisiyim.
 
 
 - Aktif olarak algoritma, C programlama, gömülü sistemler üzerine kendimi geliştiriyorum.
-- Topluluklarda aktif görev almaya çalışıyorum.
 
