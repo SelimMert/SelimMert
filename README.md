@@ -5,5 +5,10 @@ Merhabalar ben Selim Mert Durlanık.
 Uludağ üniversitesi Bilgisayar mühendisliği 1. sınıf öğrencisiyim.
 
 
-- Aktif olarak algoritma, C programlama, gömülü sistemler üzerine kendimi geliştiriyorum.
-- Sertifikalarım: 
+- Aktif olarak algoritma, C programlama, gömülü sistemler üzerinde kendimi geliştiriyorum.
+- Kendimi geliştirecek eğitim ve seminerlere düzenli olarak katılıyorum
+- 
+- Aldığım eğitimler:
+- Yapay zeka öğrenmesi eğitimi
+- git - github eğitimi
+- AI agent eğitimi
