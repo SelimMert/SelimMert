@@ -6,7 +6,8 @@ Uludağ üniversitesi Bilgisayar mühendisliği 1. sınıf öğrencisiyim.
 
 
 - Aktif olarak algoritma, C programlama, gömülü sistemler üzerinde kendimi geliştiriyorum.
-- Kendimi geliştirecek eğitim ve seminerlere düzenli olarak katılıyorum
+- Kendimi geliştirecek eğitim ve seminerlere düzenli olarak katılıyorum.
+- Tübitak, Teknofest gibi yarışmalara katıldım.
 
 -- Aldığım eğitimler:
 - Yapay zeka öğrenmesi eğitimi
