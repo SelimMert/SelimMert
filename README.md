@@ -12,3 +12,4 @@ Uludağ üniversitesi Bilgisayar mühendisliği 1. sınıf öğrencisiyim.
 - Yapay zeka öğrenmesi eğitimi
 - git - github eğitimi
 - AI agent eğitimi
+- C programlamaya giriş eğitimi
